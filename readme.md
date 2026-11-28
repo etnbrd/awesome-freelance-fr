@@ -55,6 +55,7 @@
 + [Simulateur de cotisations URSSAF micro-entrepreneur (net, versement libératoire, ACRE)](https://7eventsense-tech.github.io/) (free)
 + [Simulateur de revenus avant/après IR pour EURL / SASU](https://mon-entreprise.fr/cr%C3%A9er/statut-juridique/dirigeant) (free)
 + [Simulateur de revenus en cas de pépin](https://www.stello.eu/simulateur-de-revenus) (free)
++ [Simulateur indépendant FR : comparatif micro, EI, EURL, SASU et portage sur plusieurs années, net du foyer après impôt, open source et calcul local sans compte](https://damienbecherini.github.io/simulateur-independant-fr/) (free)
 + [Sources de calculateur de charges EURL / SASU (2017/2018)](https://github.com/AntoineViau/eurl-sasu) (free)
 + [Superindep : simulateur et comparateur de status](https://www.superindep.fr/simulateurs.html) (free)
 + [Superindep : audit de conformité autoentreprise](https://www.superindep.fr/sante-administrative.html) (free)
