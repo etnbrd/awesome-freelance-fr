@@ -43,6 +43,7 @@
 
 + [Base de donnée des taux d'imposition de la Cotisation Foncière des Entreprises](https://data.economie.gouv.fr/pages/fiscalite-locale-entreprises/) (free)
 + [Calcul des frais kilométriques (IKR)](https://www.impots.gouv.fr/simulateur-bareme-kilometrique) (free)
++ [Carnet Micro : simulateur micro-entrepreneur 2026, somme à mettre de côté (cotisations, CFP, versement libératoire, ACRE) et projection du CA face au seuil de TVA](https://atelier10e.github.io/agents-web/agent-b/simulateur/?utm_source=awesome-freelance-fr) (free)
 + [Décodage Fiscal : simulateur de statuts juridiques complet](https://decodage-fiscal.fr/simulateur-de-statuts-juridiques-pour-freelances) (free)
 + [IndéWIZ : simulateur d'optimisation de rémunération](https://indewiz.gabin.app/) (free)
 + [Etineo : Calcul du salaire d'un freelance selon les différents statuts juridiques](https://etineo.com/simulateur-salaire-freelance) (free)
