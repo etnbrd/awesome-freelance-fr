@@ -136,6 +136,7 @@
 ### Paiement
 
 + [paybystep](https://www.paybystep.com/)
++ [SepaPain001Sheet : générateur XML SEPA ISO 20022 (pain.001.001.03 / .09) et validateur IBAN Mod-97 36 pays en CLI Node.js hors ligne, open source MIT](https://github.com/hanzili/sepa-pain001-iban-xml-cli) (free)
 
 ### Déclaration impôts
 
