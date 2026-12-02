@@ -103,6 +103,7 @@
 + [MyAE](https://www.myae.fr/) (freemium)
 + [Nutilz Invoice Generator](https://nutilz.com/invoice-generator) (free)
 + [Pennylane](https://www.pennylane.com/fr/) (200€/an)
++ [Receipt Edit : générateur de facture et de reçu (sans inscription)](https://receiptedit.com/invoice-generator) (free)
 + [SolidInvoice](https://solidinvoice.co/) (free)
 + [Superindep.fr facturation](https://www.superindep.fr/facturation.html) (free)
 + [Tiime](https://www.tiime.fr/) (freemium)
