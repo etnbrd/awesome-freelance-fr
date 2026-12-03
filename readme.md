@@ -45,6 +45,7 @@
 + [Calcul des frais kilométriques (IKR)](https://www.impots.gouv.fr/simulateur-bareme-kilometrique) (free)
 + [Décodage Fiscal : simulateur de statuts juridiques complet](https://decodage-fiscal.fr/simulateur-de-statuts-juridiques-pour-freelances) (free)
 + [IndéWIZ : simulateur d'optimisation de rémunération](https://indewiz.gabin.app/) (free)
++ [LLCformation.cc : calculateur du coût réel d'une LLC américaine (frais par État, agent enregistré, EIN sans SSN)](https://llcformation.cc/fr/creer-une-llc-aux-usa) (free)
 + [Etineo : Calcul du salaire d'un freelance selon les différents statuts juridiques](https://etineo.com/simulateur-salaire-freelance) (free)
 + [FreelanceCashculator : Calcul ton TJM à partir de ton objectif de chiffre d'affaires ou de salaire](https://www.freelancecashculator.com) (free)
 + [Mon Premier Client : calcul du TJM minimum selon le net visé, le statut et les jours facturés](https://monpremierclient.fr/guides/calcul-tjm-freelance/) (free)
