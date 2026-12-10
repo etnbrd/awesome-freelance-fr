@@ -196,6 +196,10 @@
 + [Timizer](https://timizer.io/)
 + [Toggl : Traqueur de temps](https://toggl.com/)
 
+### Réponses toutes faites
+
++ [Pine Shortcut : modèles de réponses pour freelances, insérés avec un raccourci comme /merci](https://pineshortcut.com/fr/templates/fr-freelance) (freemium)
+
 ## Ressources
 
 + [La Micro by Flo : Les meilleures ressources pour les micro-entrepreneurs](https://lamicrotheque.fr/)
