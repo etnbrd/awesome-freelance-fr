@@ -59,6 +59,7 @@
 + [Superindep : simulateur et comparateur de status](https://www.superindep.fr/simulateurs.html) (free)
 + [Superindep : audit de conformité autoentreprise](https://www.superindep.fr/sante-administrative.html) (free)
 + [VideoDevis : calcul de la marge réelle d'une mission freelance (net après frais, taux horaire)](https://videodevis.fr/calculateur-marge-mission.html) (free)
++ [Simulateur Micro-BNC 2026 (SSI 25,8 %, TVA Art. 293 E) vs SASU (PFU 31,4 % / PUMa)](https://compliance.bltech.tech/fr/calculateur-micro-bnc-sasu-2026) (free)
 
 
 ## Trésorerie
@@ -89,6 +90,7 @@
 + [Abby](https://abby.fr/) (freemium)
 + [Altoviz](https://altoviz.com/fr/) (freemium)
 + [Bizyness](https://www.bizyness.fr/) (119€/an)
++ [compliance.bltech.tech : convertisseur & validateur Factur-X PDF/A-3, KYB fournisseur (INSEE + VIES + IBAN) et générateur SEPA pain.001, sans inscription](https://compliance.bltech.tech/fr/convertir-pdf-en-factur-x) (freemium)
 + [Dolibarr](https://www.dolibarr.fr/) (free)
 + [einvoicevalidator.eu : validateur Factur-X / ZUGFeRD / Peppol, sans inscription](https://einvoicevalidator.eu/fr) (free)
 + [Facture.net](https://facture.net) (free)
