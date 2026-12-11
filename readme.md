@@ -162,6 +162,7 @@
 
 ### Mise en relation
 
++ [CareerBoom](https://careerboom.ai) (agent IA : recherche d'emploi, CV ATS et lettres de motivation, candidature après validation)
 + [Comet](https://www.comet.co/) (comission 15%)
 + [CremeDeLaCreme](https://cremedelacreme.io) (commission 15%)
 + [Free-Work](https://www.free-work.com/fr/) (aucune commission)
