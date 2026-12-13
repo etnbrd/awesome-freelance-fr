@@ -92,6 +92,7 @@
 + [Dolibarr](https://www.dolibarr.fr/) (free)
 + [einvoicevalidator.eu : validateur Factur-X / ZUGFeRD / Peppol, sans inscription](https://einvoicevalidator.eu/fr) (free)
 + [Facture.net](https://facture.net) (free)
++ [FacturXDesk : lecture de factures Factur-X et export comptable en local](https://facturxdesk.com/fr/factur-x-vers-excel-fec) (freemium)
 + [Générateur de facture micro-entrepreneur PDF (sans inscription, open source)](https://7eventsense-tech.github.io/facture/) (free)
 + [Freebe](https://www.freebe.me/) (84€/an)
 + [Freelancer](https://freelancer-app.fr/) (freemium)
