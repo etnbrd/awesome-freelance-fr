@@ -96,6 +96,7 @@
 + [Freebe](https://www.freebe.me/) (84€/an)
 + [Freelancer](https://freelancer-app.fr/) (freemium)
 + [Henrri](https://www.henrri.com/) (freemium)
++ [Intaj Invoice : facture et devis en PDF, sans inscription, documents en 17 langues (PDF simple, pas Factur-X)](https://intaj.shop/fr/tools/invoice-generator/?ref=dir-awesomefreelancefr-fr) (free)
 + [Invoice Quick](https://invoicequick.com/) (freemium)
 + [irma](https://irma.vision/) (à partir de 10€/mois)
 + [Libeo](https://libeo.io/) (588€/an)
