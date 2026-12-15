@@ -195,6 +195,7 @@
 + [CRMlead : CRM pour suivre ses leads, relances et rendez-vous](https://crmlead.io/) (freemium)
 + [Timizer](https://timizer.io/)
 + [Toggl : Traqueur de temps](https://toggl.com/)
++ [wa2agent : serveur MCP WhatsApp hébergé qui permet à Instinct et Muse de relever les échéances dans les échanges clients sélectionnés, en lecture seule](https://wa2agent.link)
 
 ## Ressources
 
