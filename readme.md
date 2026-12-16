@@ -182,6 +182,7 @@
 ### Signature en ligne
 
 + [Blockusign](https://blockusign.co/)
++ [CECO PDF - signer, remplir et corriger un PDF ou un scan dans sa police d'origine](https://cecopdf.com/fr/signer-pdf) (freemium)
 + [Documenso](https://documenso.com/)
 + [DocuSign](https://www.docusign.com/fr-fr)
 + [Dropbox Sign](https://sign.dropbox.com/)
