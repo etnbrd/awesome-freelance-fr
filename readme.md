@@ -33,6 +33,7 @@
 + [Attestat.io - Attestation comptable pour les auto-entrepreneurs et les indépendants](https://attestat.io/) (249€)
 + [BOLD - Modèles de contrats](https://www.wearebold.co/documents)
 + [Captain Contrat - Rédaction contrats, mise en relation avocat](https://www.captaincontrat.com/) (selon prestation)
++ [Contract Maker - Contrats PDF à signer sur place (NDA, prestation, prêt), application Android hors ligne](https://play.google.com/store/apps/details?id=com.play3rs.contractmaker) (freemium)
 + [Contrats.tech - La bibliothèque de contrats open-source](https://www.contrats.tech/)
 + [freelance-contrats - Modèles de contrats pour freelances informatiques](https://github.com/freelance-info/freelance-contrats)
 + [Jurismatic - Modèles de documents pour startup (statuts, cession de PI ...)](https://github.com/jurismatic/jurismatic) (free)
