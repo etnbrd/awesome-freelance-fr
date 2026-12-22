@@ -97,6 +97,7 @@
 + [Freelancer](https://freelancer-app.fr/) (freemium)
 + [Henrri](https://www.henrri.com/) (freemium)
 + [Invoice Quick](https://invoicequick.com/) (freemium)
++ [InvoOrbit : générateur de factures, devis, reçus et bons de commande dans le navigateur, sans envoi](https://invoorbit.runlocaltools.com/) (freemium)
 + [irma](https://irma.vision/) (à partir de 10€/mois)
 + [Libeo](https://libeo.io/) (588€/an)
 + [Lycha](https://www.lycha.fr/) (free)
