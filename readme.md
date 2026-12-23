@@ -43,6 +43,7 @@
 
 + [Base de donnée des taux d'imposition de la Cotisation Foncière des Entreprises](https://data.economie.gouv.fr/pages/fiscalite-locale-entreprises/) (free)
 + [Calcul des frais kilométriques (IKR)](https://www.impots.gouv.fr/simulateur-bareme-kilometrique) (free)
++ [CloseKite : calcul de TVA, HT vers TTC et TTC vers HT](https://closekite.com/fr/tools/vat-calculator/) (free)
 + [Décodage Fiscal : simulateur de statuts juridiques complet](https://decodage-fiscal.fr/simulateur-de-statuts-juridiques-pour-freelances) (free)
 + [IndéWIZ : simulateur d'optimisation de rémunération](https://indewiz.gabin.app/) (free)
 + [Etineo : Calcul du salaire d'un freelance selon les différents statuts juridiques](https://etineo.com/simulateur-salaire-freelance) (free)
@@ -89,6 +90,7 @@
 + [Abby](https://abby.fr/) (freemium)
 + [Altoviz](https://altoviz.com/fr/) (freemium)
 + [Bizyness](https://www.bizyness.fr/) (119€/an)
++ [CloseKite : générateur de facture PDF dans le navigateur, sans inscription](https://closekite.com/fr/tools/invoice-generator/) (free)
 + [Dolibarr](https://www.dolibarr.fr/) (free)
 + [einvoicevalidator.eu : validateur Factur-X / ZUGFeRD / Peppol, sans inscription](https://einvoicevalidator.eu/fr) (free)
 + [Facture.net](https://facture.net) (free)
