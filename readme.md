@@ -36,6 +36,7 @@
 + [Contrats.tech - La bibliothèque de contrats open-source](https://www.contrats.tech/)
 + [freelance-contrats - Modèles de contrats pour freelances informatiques](https://github.com/freelance-info/freelance-contrats)
 + [Jurismatic - Modèles de documents pour startup (statuts, cession de PI ...)](https://github.com/jurismatic/jurismatic) (free)
++ [Le Labo des Indés - Modèle de facture Excel pour auto-entrepreneur](https://labodesindes.com/facturation-electronique/facture-excel/) (free)
 + [Modèles de contrats utilisables par des freelances, validés par un avocat, et sous license MIT](https://github.com/purban/contrats-francais) (free)
 + [Tomorro - Modèles de contrats](https://www.gotomorro.com/fr/modeles-de-contrats)
 
