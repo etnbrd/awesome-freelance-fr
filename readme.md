@@ -196,6 +196,10 @@
 + [Timizer](https://timizer.io/)
 + [Toggl : Traqueur de temps](https://toggl.com/)
 
+### Accès à distance
+
++ [Remio : Accéder à son Mac ou PC de bureau depuis un iPhone, un iPad, Android ou un autre ordinateur](https://remio.net/?ct=gh-freelance-fr) (freemium)
+
 ## Ressources
 
 + [La Micro by Flo : Les meilleures ressources pour les micro-entrepreneurs](https://lamicrotheque.fr/)
