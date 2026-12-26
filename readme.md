@@ -196,6 +196,10 @@
 + [Timizer](https://timizer.io/)
 + [Toggl : Traqueur de temps](https://toggl.com/)
 
+### Communication
+
++ [Warmr : programmation de posts Instagram, TikTok, LinkedIn et YouTube](https://warmr.pt-pro.ch/) (freemium)
+
 ## Ressources
 
 + [La Micro by Flo : Les meilleures ressources pour les micro-entrepreneurs](https://lamicrotheque.fr/)
