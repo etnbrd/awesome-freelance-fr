@@ -193,6 +193,7 @@
 
 + [Avendo : Gestion des clients, missions, paiements et rendez-vous](https://avendo-app.com/fr/) (freemium)
 + [CRMlead : CRM pour suivre ses leads, relances et rendez-vous](https://crmlead.io/) (freemium)
++ [Prospecter : CRM de prospection open source, à héberger soi-même](https://github.com/SO-LEAN/prospecterapp) (gratuit)
 + [Timizer](https://timizer.io/)
 + [Toggl : Traqueur de temps](https://toggl.com/)
 
