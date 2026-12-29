@@ -47,6 +47,7 @@
 + [IndéWIZ : simulateur d'optimisation de rémunération](https://indewiz.gabin.app/) (free)
 + [Etineo : Calcul du salaire d'un freelance selon les différents statuts juridiques](https://etineo.com/simulateur-salaire-freelance) (free)
 + [FreelanceCashculator : Calcul ton TJM à partir de ton objectif de chiffre d'affaires ou de salaire](https://www.freelancecashculator.com) (free)
++ [GlobalCostCalc : simulateur micro-entrepreneur URSSAF 2027 (cotisations, ACRE, net mensuel) et comparateur salarié vs indépendant](https://globalcostcalc.com/fr/freelance-tax/) (free)
 + [Mon Premier Client : calcul du TJM minimum selon le net visé, le statut et les jours facturés](https://monpremierclient.fr/guides/calcul-tjm-freelance/) (free)
 + [Mon Premier Client : simulateur de charges micro-entrepreneur 2026 (cotisations, ACRE, versement libératoire)](https://monpremierclient.fr/guides/simulateur-charges-micro-entrepreneur/) (free)
 + [Seuil de TVA micro-entrepreneur : calculateur de dépassement de la franchise](https://7eventsense-tech.github.io/seuil-tva/) (free)
