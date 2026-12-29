@@ -108,6 +108,7 @@
 + [Tiime](https://www.tiime.fr/) (freemium)
 + [Tiime AE](https://www.tiime-ae.fr/) (freemium)
 + [VideoDevis : générateur de devis pour vidéastes freelance, pré-chiffré au prix du marché, sans inscription](https://videodevis.fr/calculateur-devis.html) (free)
++ [XML Invoice Converter : validateur et convertisseur Factur-X / ZUGFeRD / XRechnung / Peppol](https://xmlinvoiceconverter.com/fr/validateur-factur-x/) (freemium)
 + [Zervant](https://www.zervant.com/) (freemium)
 + [Zoho Invoice](https://www.zoho.com/invoice/) (freemium)
 
