@@ -193,6 +193,7 @@
 
 + [Avendo : Gestion des clients, missions, paiements et rendez-vous](https://avendo-app.com/fr/) (freemium)
 + [CRMlead : CRM pour suivre ses leads, relances et rendez-vous](https://crmlead.io/) (freemium)
++ [Meetzy : CRM pour suivre ses clients, ses devis et ses relances par email et WhatsApp](https://www.meetzy.ai/) (freemium)
 + [Timizer](https://timizer.io/)
 + [Toggl : Traqueur de temps](https://toggl.com/)
 
