@@ -108,6 +108,7 @@
 + [Tiime](https://www.tiime.fr/) (freemium)
 + [Tiime AE](https://www.tiime-ae.fr/) (freemium)
 + [VideoDevis : générateur de devis pour vidéastes freelance, pré-chiffré au prix du marché, sans inscription](https://videodevis.fr/calculateur-devis.html) (free)
++ [WareRushAI : gestion des stocks, facturation automatisée et logistique e-commerce IA](https://warerushai.com/fr) (freemium)
 + [Zervant](https://www.zervant.com/) (freemium)
 + [Zoho Invoice](https://www.zoho.com/invoice/) (freemium)
 
