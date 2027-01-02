@@ -41,6 +41,7 @@
 
 ### Calculateurs
 
++ [AI Make Money : calcul du supplément à facturer pour les retouches afin de maintenir son taux horaire (euros ou dollars)](https://aimakemoney.io/fr/tools/freelance-rate-calculator) (free)
 + [Base de donnée des taux d'imposition de la Cotisation Foncière des Entreprises](https://data.economie.gouv.fr/pages/fiscalite-locale-entreprises/) (free)
 + [Calcul des frais kilométriques (IKR)](https://www.impots.gouv.fr/simulateur-bareme-kilometrique) (free)
 + [Décodage Fiscal : simulateur de statuts juridiques complet](https://decodage-fiscal.fr/simulateur-de-statuts-juridiques-pour-freelances) (free)
